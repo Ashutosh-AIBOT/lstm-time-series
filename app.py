@@ -6,6 +6,8 @@ import plotly.express as px
 import yfinance as yf
 from datetime import datetime, timedelta
 from dashboard_core import (
+import utils.transport
+import utils.session
     forecast_next5, get_training_metrics, 
     get_metrics_summary, get_engineering_report, get_project_story,
     get_test_samples, get_forecast_bias
